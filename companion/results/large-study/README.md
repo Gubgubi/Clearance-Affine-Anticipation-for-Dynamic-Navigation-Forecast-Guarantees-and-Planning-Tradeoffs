@@ -1,0 +1,3 @@
+# Saved large-study results
+
+The full trial index (3,200 rows), paired comparisons (2,800), outcome cells (160), and class/group summary tables retain all improved, adverse and unchanged outcomes. `authorized-config.json`, `frozen-manifest.json` and `notebook-provenance.json` document the historical execution. Paths and source hashes embedded in historical records identify that execution, not a current file inventory. The supplied verifier checks the exact notebook and canonical manifest identities. Compact path inputs and the saved-data path-analysis program are not included; summary tables alone do not rerun that analysis or the original experiments.

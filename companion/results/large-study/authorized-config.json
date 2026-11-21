@@ -1,0 +1,199 @@
+{
+  "air_solve_watchdog_s": null,
+  "artificial_planning_delay_s": 0.0,
+  "backend": "mocksimdyn",
+  "control_dt_s": 0.25,
+  "descriptive_admission_evidence": {
+    "current_identities": {
+      "config_sha256": "1be73f33837b2be65d6c768b7bad1484e7eb750dbdf29bef6821a78dfddb024f",
+      "implementation_sha256": "cfdc9d72c3c00e61bc62880cd78abad122a54e9cd968d195469ab03bf4a1e2c9",
+      "primitive_sha256": "ff087bf8ba39aa21d649a6a59f5ba83813b2e0c719d56e009375bdb3e56307d2"
+    },
+    "execution_demonstrated": true,
+    "final_study_qualified": false,
+    "limitations": [
+      "ancestor evidence; not an identical-byte final qualification",
+      "R26 telemetry remains measurement-invalid; R27 covers A*/Dijkstra only"
+    ],
+    "measurement_qualified": false,
+    "references": [
+      {
+        "backend": "mocksimdyn",
+        "commit": "745a2ef7dc658bf9f6e521d0f9093920fb241b7d",
+        "identity_relation": "accepted ancestor",
+        "measurement_status": "accepted qualification evidence",
+        "path": "docs/six-planner-40x20-episodes-r13.md",
+        "planners": "all-six",
+        "revision": "R13"
+      },
+      {
+        "backend": "airsim",
+        "commit": "0a37d386ff37ce8a897f7e78e23458a1536b6785",
+        "identity_relation": "accepted ancestor",
+        "measurement_status": "invalid",
+        "path": "docs/paused-matrix-continuation-r26.md",
+        "planners": "all-six",
+        "revision": "R26"
+      },
+      {
+        "backend": "airsim",
+        "commit": "3a6b456a093a3d396b586a06a95ed3128001702e",
+        "identity_relation": "accepted ancestor",
+        "measurement_status": "valid targeted",
+        "path": "docs/telemetry-stage2-readiness-r27.md",
+        "planners": "astar,dijkstra",
+        "revision": "R27"
+      },
+      {
+        "backend": "both",
+        "commit": "3624c8c0fb5687b201e468e55a80f8ddfd5ad7f3",
+        "identity_relation": "direct parent",
+        "measurement_status": "dry parity",
+        "path": "docs/stage2-publication-completion-r29.md",
+        "planners": "all-six",
+        "revision": "R29"
+      }
+    ],
+    "schema_version": 1
+  },
+  "environment_seed_namespace": "main-mock-large-v1-environment",
+  "environments": [
+    {
+      "id": "counterflow",
+      "parameters": {
+        "difficulty": "hard"
+      }
+    },
+    {
+      "id": "commitment",
+      "parameters": {
+        "difficulty": "hard"
+      }
+    },
+    {
+      "id": "random_disc",
+      "parameters": {
+        "difficulty": "hard"
+      }
+    },
+    {
+      "id": "moving_bottleneck",
+      "parameters": {
+        "difficulty": "hard"
+      }
+    }
+  ],
+  "execute": true,
+  "execution_mode": "realtime",
+  "execution_purpose": "descriptive_pilot",
+  "execution_repeats": 1,
+  "expansion_config": {
+    "beam_depth_factor": 2,
+    "beam_grid_expansion_factor": 8,
+    "beam_width": 32,
+    "connector_length_cells": 8.0,
+    "connector_min_radius_cells": 1.0,
+    "connector_radius_cells": 3,
+    "curve_chord_error_m": 0.005,
+    "curve_heading_step_rad": 0.19634954084936207,
+    "grid_expansion_factor": 4,
+    "lattice_expansion_factor": 4,
+    "lattice_heading_count": 8,
+    "primitive_version": "forward_line_arc_8_v1",
+    "schema_version": 1
+  },
+  "grid_height_cells": 20,
+  "grid_resolution_m": 0.5,
+  "grid_width_cells": 40,
+  "max_episode_steps": 512,
+  "mock_solve_deadline_s": null,
+  "order_seed_namespace": "main-mock-large-v1-order",
+  "output_directory": "../results/65-mocksimdyn-large-v1/checkpoint",
+  "paired_seeds": [
+    620000,
+    620001,
+    620002,
+    620003,
+    620004,
+    620005,
+    620006,
+    620007,
+    620008,
+    620009,
+    620010,
+    620011,
+    620012,
+    620013,
+    620014,
+    620015,
+    620016,
+    620017,
+    620018,
+    620019
+  ],
+  "planner_seed_namespace": "main-mock-large-v1-planner",
+  "planners": [
+    "astar",
+    "prm_star",
+    "rrt_star",
+    "dijkstra",
+    "beam"
+  ],
+  "preset": "large_mock_v1",
+  "primitive_sha256": "ff087bf8ba39aa21d649a6a59f5ba83813b2e0c719d56e009375bdb3e56307d2",
+  "profile": "five_planner_mock_transfer_v1",
+  "psa_gammas": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5
+  ],
+  "qualification_evidence_root": null,
+  "qualification_lock_path": null,
+  "qualification_manifest": null,
+  "qualification_summary": {
+    "identities": {
+      "config_sha256": "1be73f33837b2be65d6c768b7bad1484e7eb750dbdf29bef6821a78dfddb024f",
+      "implementation_sha256": "cfdc9d72c3c00e61bc62880cd78abad122a54e9cd968d195469ab03bf4a1e2c9",
+      "primitive_sha256": "ff087bf8ba39aa21d649a6a59f5ba83813b2e0c719d56e009375bdb3e56307d2"
+    },
+    "planners": {
+      "astar": {
+        "airsim": "not_run",
+        "mocksimdyn": "not_run",
+        "offline_lidar": "not_run"
+      },
+      "beam": {
+        "airsim": "not_run",
+        "mocksimdyn": "not_run",
+        "offline_lidar": "not_run"
+      },
+      "dijkstra": {
+        "airsim": "not_run",
+        "mocksimdyn": "not_run",
+        "offline_lidar": "not_run"
+      },
+      "prm_star": {
+        "airsim": "not_run",
+        "mocksimdyn": "not_run",
+        "offline_lidar": "not_run"
+      },
+      "rrt_star": {
+        "airsim": "not_run",
+        "mocksimdyn": "not_run",
+        "offline_lidar": "not_run"
+      }
+    },
+    "schema_version": 1
+  },
+  "resume": false,
+  "resume_policy": "validated_committed_only",
+  "robot_speed_mps": 1.25,
+  "run_id": "mocksimdyn-large-v1-20260915",
+  "simulation_horizon_s": 60.0,
+  "wall_budget_s": 43200.0,
+  "whole_notebook_guard_s": 43200.0
+}

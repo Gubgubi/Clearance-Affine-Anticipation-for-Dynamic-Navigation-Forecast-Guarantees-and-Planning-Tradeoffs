@@ -1,0 +1,98 @@
+{
+  "scope": "Frontiers minimal existing-material companion; one historical notebook execution",
+  "source_parent": "89b4de920ca04bdd24a5dcca647611ece9a5ff8d",
+  "files": [
+    {
+      "file": "code/requirements-airsim.txt",
+      "sha256": "a389152cd8b92b1540610ee971358c81661fb463aa5a5d89a2ce3d91d84a1d31",
+      "bytes": 225
+    },
+    {
+      "file": "code/requirements-notebooks.txt",
+      "sha256": "3d65d3e71413e5d223da8c069f25b634053f17b8ce4ddf403ce309a700adfa18",
+      "bytes": 224
+    },
+    {
+      "file": "code/verify_source_identities.py",
+      "sha256": "729dee7563e7ef34348bd745e2e36249886882be2d30fe5ec023256c04a3b3f7",
+      "bytes": 1391
+    },
+    {
+      "file": "notebooks/00_psa_field_lift_math.ipynb",
+      "sha256": "06d5d0db0f4720ce133214439c92a5dad7d5aec28f375eb54264b8921d5d4f16",
+      "bytes": 29203
+    },
+    {
+      "file": "notebooks/01_psa_field_lift_mocksimdyn.ipynb",
+      "sha256": "3d656c0dea5d3c24697bbed7dbb6edc1b1786a64c26a8fabd69c6e028ce38b74",
+      "bytes": 394561
+    },
+    {
+      "file": "notebooks/02_psa_field_lift_airsim.ipynb",
+      "sha256": "9e68aab7de10a60f8efce264a3a5a1b2140e31d29f8df15ca0885cb3dd4c5e38",
+      "bytes": 363693
+    },
+    {
+      "file": "notebooks/03_psa_cross_planner_mocksimdyn.ipynb",
+      "sha256": "0a1691efc9eb18938030f58a8b703ee96c6b63c498413b42b566979391378d85",
+      "bytes": 409845
+    },
+    {
+      "file": "notebooks/executed-03-result65.ipynb",
+      "sha256": "bd6f66fee1851025d993081aa46a5ac96188944a0dbfc5fb7540e16550d10e7e",
+      "bytes": 652716
+    },
+    {
+      "file": "README.md",
+      "sha256": "a3680d4f48466a5747212bd3ea70c87567df5a8669102a5a3e8a956ceee9b640",
+      "bytes": 2366
+    },
+    {
+      "file": "results/large-study/authorized-config.json",
+      "sha256": "412114a49047c618e31fd1ef7b8f39f97e2922e03e5a8bab934af34cf129b61f",
+      "bytes": 5698
+    },
+    {
+      "file": "results/large-study/class-summary.csv",
+      "sha256": "04d1fd8f2ec36438beb1f08c5a831169228ff9d8b7e83947600c03b69ae1ab87",
+      "bytes": 3686
+    },
+    {
+      "file": "results/large-study/frozen-manifest.json",
+      "sha256": "188c3aa5d0b3da8690de8664cb653da84270bb278fe0e2d04f779e5e0e1dc29c",
+      "bytes": 4787592
+    },
+    {
+      "file": "results/large-study/group-summary.csv",
+      "sha256": "e3e1a2065fbaf89f0513e5c72b3429c3d5cd6d323ef636d70cadd5551bc015a7",
+      "bytes": 23571
+    },
+    {
+      "file": "results/large-study/notebook-provenance.json",
+      "sha256": "9d286a227294d345a7fafc71139b34527561ca00885b50e1c159cd83eff4f248",
+      "bytes": 1788
+    },
+    {
+      "file": "results/large-study/outcome-cells.csv",
+      "sha256": "39ce74771909d46d1915f3b6bf5d0a47c65606b0631cc2392f34aa86ece482f4",
+      "bytes": 6842
+    },
+    {
+      "file": "results/large-study/pairs.csv",
+      "sha256": "5b3b0b47cdc6b94b17fd257e2b62d0a7259006ac7e5fb5f58801b923c152dfed",
+      "bytes": 487266
+    },
+    {
+      "file": "results/large-study/README.md",
+      "sha256": "2b1e9f9655d80d91fd868122b08b559dd1d85209208a79fac6e7311aa88e7390",
+      "bytes": 664
+    },
+    {
+      "file": "results/large-study/trials.csv",
+      "sha256": "7eeff995ff2ee2667aca4aa85517e8e51e9a07a24f309c9abeb506a19e0e9fb2",
+      "bytes": 1079689
+    }
+  ],
+  "historical_identity_note": "Embedded source paths/hashes describe historical executions, not newly supplied code. Notebook requirements and AirSim include retain the existing arXiv candidate bytes; the AirSim include was previously adjusted to requirements-notebooks.txt.",
+  "availability": "Additional supporting data and saved-data analysis are available from the corresponding author upon request, without undue reservation, separately from this19-file initial-upload subset."
+}

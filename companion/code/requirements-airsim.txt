@@ -1,0 +1,7 @@
+-r requirements-notebooks.txt
+# Retained AirSim RPC stack; the qualified Blocks/native package is external.
+airsim==1.8.1
+msgpack-python==0.5.6
+msgpack-rpc-python==0.4.1
+opencv-contrib-python==4.13.0.92
+tornado==4.5.3

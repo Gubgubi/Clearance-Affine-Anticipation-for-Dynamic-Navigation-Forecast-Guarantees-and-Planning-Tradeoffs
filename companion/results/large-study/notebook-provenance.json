@@ -1,0 +1,36 @@
+{
+  "00_psa_field_lift_math.ipynb": {
+    "HEAD_sha256": "06d5d0db0f4720ce133214439c92a5dad7d5aec28f375eb54264b8921d5d4f16",
+    "code_cell_count": 10,
+    "differs_from_HEAD_at_package_time": false,
+    "packaged_sha256": "06d5d0db0f4720ce133214439c92a5dad7d5aec28f375eb54264b8921d5d4f16"
+  },
+  "01_psa_field_lift_mocksimdyn.ipynb": {
+    "HEAD_sha256": "7a625402a1b6ade216bb98790ce52ef7cac0e8b7276b1cb00fbdc4e18dea26e9",
+    "code_cell_count": 29,
+    "differs_from_HEAD_at_package_time": true,
+    "packaged_sha256": "3d656c0dea5d3c24697bbed7dbb6edc1b1786a64c26a8fabd69c6e028ce38b74"
+  },
+  "03_psa_cross_planner_mocksimdyn.ipynb": {
+    "HEAD_sha256": "0a1691efc9eb18938030f58a8b703ee96c6b63c498413b42b566979391378d85",
+    "code_cell_count": 29,
+    "differs_from_HEAD_at_package_time": false,
+    "packaged_sha256": "0a1691efc9eb18938030f58a8b703ee96c6b63c498413b42b566979391378d85"
+  },
+  "executed-03-result65.ipynb": {
+    "changed_code_cell_indices_zero_based": [
+      1,
+      19,
+      26
+    ],
+    "difference_summary": {
+      "1": "Frozen Result65 experiment configuration versus maintained 03's later R37 bridge configuration",
+      "19": "Later publication_experiment module changes, including AirSim family inventory and runtime fields",
+      "26": "Implementation identity and host-budget text differ"
+    },
+    "frozen_code_sha256": "3e0a9b2b8e89d7499d9ddd61f738cec468236190c0c636b6df0fab306995eebe",
+    "historical_reproduction_route": "This executed notebook plus frozen config/manifest, not the maintained 03 configuration",
+    "maintained_03_code_sha256": "c13438d7f5adb945ab6019531b6de1875d277939ff9d1cb293d175a150259baa",
+    "packaged_sha256": "bd6f66fee1851025d993081aa46a5ac96188944a0dbfc5fb7540e16550d10e7e"
+  }
+}

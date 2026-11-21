@@ -1,0 +1,9 @@
+{
+  "source_archive": "PSA_Frontiers_Notebooks_Results_2026-10-24.zip",
+  "source_archive_sha256": "c9b5ffa699d34a422fd8050c53858ac0b3974ead44ae13ed18e06ef812bb1474",
+  "paper_source_commit": "8b3c9030d3c7a94430b14d06198e6cb078428fd0",
+  "companion_files": 19,
+  "packaged_date": "2026-11-21",
+  "scientific_files_modified": false,
+  "experiments_run": false
+}
