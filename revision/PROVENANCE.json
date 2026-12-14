@@ -1,0 +1,71 @@
+{
+  "archive_bytes": 81261254,
+  "archive_doi": null,
+  "archive_sha256": "9bd41911efd58f1879e1fbe5443aa9aa33ae64806c397c91b400e25cfa950c60",
+  "excluded_administrative_paths": [
+    "additional-release-assets/manuscript-identity.json",
+    "papers/psa-field-lift/figures/figure-alt-text-frontiers-20261016.md",
+    "papers/psa-field-lift/figures/figure-alt-text.md",
+    "papers/psa-field-lift/revision/frontiers-round-1/archive/DOI_METADATA_DRAFT.json",
+    "papers/psa-field-lift/revision/frontiers-round-1/archive/PUBLICATION.md",
+    "papers/psa-field-lift/revision/frontiers-round-1/experiments/RUN_STATUS.md"
+  ],
+  "experiment_groups_added": [
+    "analysis",
+    "controlled-o",
+    "controlled-sipp",
+    "matched-study",
+    "rrt-closed-loop",
+    "rrt-fixed",
+    "rrt-retained"
+  ],
+  "manifest_sha256": "31fbcf9b598be821f375b53b4c5594628c59787f46e9e96d5de4eee74913aea9",
+  "october_source_commit": "8b3c9030d3c7a94430b14d06198e6cb078428fd0",
+  "payload_bytes": 380542443,
+  "payload_files": 11874,
+  "prior_author_selection_files_verified": 428,
+  "raw_Result65_attempts_included": 3200,
+  "raw_Result65_results_verified": 3200,
+  "release": "frontiers-revision-v1.0",
+  "release_tag": "frontiers-revision-v1.0",
+  "release_url": "https://github.com/Gubgubi/PSA-Field-Lift/releases/tag/frontiers-revision-v1.0",
+  "replaced_documentation": [
+    "papers/psa-field-lift/revision/frontiers-round-1/archive/README.md",
+    "papers/psa-field-lift/figures/figure-source/regimes-provenance.json"
+  ],
+  "scientific_evidence_sha256": {
+    "papers/psa-field-lift/revision/frontiers-round-1/EXPERIMENT_MANIFEST.json": "4d38e1d4d041a3b0510ff0086bd7ae87a16b48542f2bcc6e995def439b662e90",
+    "papers/psa-field-lift/revision/frontiers-round-1/diagnostics/rrt-persistence/RETENTION_MANIFEST.json": "6999b17ea7f918520583a224931f955e23b5d63efb7e6a5fb7f7c2ba49661bf5",
+    "papers/psa-field-lift/revision/frontiers-round-1/experiments/MATCHED_MANIFEST.json": "c8f1f8c1ca5812d8074b306cbecafdc865ec92b10d237f1a5c93d6dc328904c7",
+    "papers/psa-field-lift/revision/frontiers-round-1/experiments/RRT_RESET_MANIFEST.json": "192598ef6659eeeae561f2fa619ca402f3d12bc607f1e81677bd4ee245b757f4",
+    "papers/psa-field-lift/supplementary/large-study/data/frozen-manifest.json": "188c3aa5d0b3da8690de8664cb653da84270bb278fe0e2d04f779e5e0e1dc29c",
+    "revision-results/analysis/Figure05.pdf": "38fa47c127c84efd5ed2e2c4ccd13ff2c51df0636f1aeb585a11c16d2802e7a7",
+    "revision-results/analysis/controlled-cases.json": "fa83e1ca465c2859c8052b1c84974e34ee5d446cde95b54f96e291002911a19b",
+    "revision-results/analysis/controlled-summary.json": "8e14fe083733615bd4cd4d7c4982dc5c0b3885b1ce5a21c95d0cfb46c7b41275",
+    "revision-results/analysis/matched-astar-primary.json": "ad8cfc8b7827d3ab375046020419cb7a3f9bc56cad0b2a2ef59166d02cd22c2a",
+    "revision-results/analysis/matched-forecast-witness.json": "f4070d0be9dc541c8aa5083afebd89888c24a804c9d0a9a91b91b70f332e0db5",
+    "revision-results/analysis/matched-mechanism-witnesses.json": "652c23488f724389f19b07465b06ac853592ea49f9fb396e17fbb1625087aef9",
+    "revision-results/analysis/matched-summary.json": "150087a39c8960035e5f3d5bc6f40d8e14ee44a425f56e6141badabfd896d569",
+    "revision-results/analysis/matched-unit-five-planners.json": "2deecc37130ff67ad58eb2af29687a4597da729d05e9756de8ab4f357a85184a",
+    "revision-results/analysis/representation-probe.json": "d679175f52b432854cb1108b43147d2975609c9274250507436f763b3ae463f5",
+    "revision-results/analysis/rrt-fixed-summary.json": "07a268e66308701a0ce7ff5e6bdc42877a9f6135122fccbeed20cd98ae6a128d",
+    "revision-results/analysis/rrt-reset-summary.json": "8b0feee64c7bb1b8e08cca09dee3288f8a1bcd977e3b515e373c270b8ec0c8b7",
+    "revision-results/analysis/rrt-retained-3000-disposition.json": "b749bccab3fb65221ad51243f557251f1202f5889cb7afdd1b2756e2f231d128",
+    "revision-results/analysis/rrt-retained-summary.json": "80b6c90ed80b2cdb4a9933ac293b25f245ac01e01f7d7b82ee2535e456d808a9"
+  },
+  "scientific_source_commit": "da7f53e920c426734d10c7273e1727ddf213af72",
+  "section_counts": {
+    "CITATION.cff": 1,
+    "LICENSE.md": 1,
+    "LICENSES": 4,
+    "LICENSE_SCOPE.tsv": 1,
+    "PUBLIC_PROVENANCE.json": 1,
+    "article-figures": 8,
+    "papers": 749,
+    "prior-author-selection": 428,
+    "raw": 6400,
+    "revision-results": 4281
+  },
+  "source_archive_sha256": "a17c577f1e60dd8c9acff7f9b9728e4d85cc33948a5aaff75af6c044a6c77dfd",
+  "source_checkout_head": "da7f53e920c426734d10c7273e1727ddf213af72"
+}

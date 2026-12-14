@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this versioned paper companion and archive when using the software or data."
+title: "Clearance-Affine Anticipation for Dynamic Navigation: Forecast Guarantees and Planning Tradeoffs"
+type: dataset
+authors:
+  - family-names: Maitra
+    given-names: Satyaki
+  - family-names: Orzechowski
+    given-names: Pawel
+version: "frontiers-revision-v1.0"
+repository-code: "https://github.com/Gubgubi/PSA-Field-Lift"
+url: "https://github.com/Gubgubi/PSA-Field-Lift/releases/tag/frontiers-revision-v1.0"
+abstract: "Research software and reproducibility data for the author manuscript under review at Frontiers in Robotics and AI (manuscript 2040897). See LICENSE.md for file-specific terms."
