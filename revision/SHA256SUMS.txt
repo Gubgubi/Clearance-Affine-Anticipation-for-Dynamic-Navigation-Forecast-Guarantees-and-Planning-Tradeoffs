@@ -1,2 +1,0 @@
-9bd41911efd58f1879e1fbe5443aa9aa33ae64806c397c91b400e25cfa950c60  PSA-Field-Lift-Frontiers-Round1-Public-v1.0.zip
-31fbcf9b598be821f375b53b4c5594628c59787f46e9e96d5de4eee74913aea9  ARCHIVE_MANIFEST.json

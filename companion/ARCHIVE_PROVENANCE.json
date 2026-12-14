@@ -1,7 +1,7 @@
 {
-  "archive_bytes": 81261254,
+  "archive_bytes": 81261387,
   "archive_doi": null,
-  "archive_sha256": "9bd41911efd58f1879e1fbe5443aa9aa33ae64806c397c91b400e25cfa950c60",
+  "archive_sha256": "726eb0679aab402363663c60a667e4665b71ea6507a423734d7c020914b66c70",
   "excluded_administrative_paths": [
     "additional-release-assets/manuscript-identity.json",
     "papers/psa-field-lift/figures/figure-alt-text-frontiers-20261016.md",
@@ -19,16 +19,16 @@
     "rrt-fixed",
     "rrt-retained"
   ],
-  "manifest_sha256": "31fbcf9b598be821f375b53b4c5594628c59787f46e9e96d5de4eee74913aea9",
+  "manifest_sha256": "49f293f81d8025d7b39030aaa154952630ac7ac5808b549c78ad15470fbf674f",
   "october_source_commit": "8b3c9030d3c7a94430b14d06198e6cb078428fd0",
-  "payload_bytes": 380542443,
+  "payload_bytes": 380542647,
   "payload_files": 11874,
   "prior_author_selection_files_verified": 428,
   "raw_Result65_attempts_included": 3200,
   "raw_Result65_results_verified": 3200,
-  "release": "frontiers-revision-v1.0",
-  "release_tag": "frontiers-revision-v1.0",
-  "release_url": "https://github.com/Gubgubi/PSA-Field-Lift/releases/tag/frontiers-revision-v1.0",
+  "release": "paper",
+  "release_tag": "paper",
+  "release_url": "https://github.com/Gubgubi/Clearance-Affine-Anticipation-for-Dynamic-Navigation-Forecast-Guarantees-and-Planning-Tradeoffs/releases/tag/paper",
   "replaced_documentation": [
     "papers/psa-field-lift/revision/frontiers-round-1/archive/README.md",
     "papers/psa-field-lift/figures/figure-source/regimes-provenance.json"
@@ -67,5 +67,23 @@
     "revision-results": 4281
   },
   "source_archive_sha256": "a17c577f1e60dd8c9acff7f9b9728e4d85cc33948a5aaff75af6c044a6c77dfd",
-  "source_checkout_head": "da7f53e920c426734d10c7273e1727ddf213af72"
+  "source_checkout_head": "da7f53e920c426734d10c7273e1727ddf213af72",
+  "unbranded_author_pdfs": {
+    "manuscripts/October-25/PSA_Frontiers_revised.pdf": {
+      "pages": 36,
+      "sha256": "fc66f9fa22c3a62df4d2e41ecbffe97de62b3237c041e8945767d4429b9cbe6c"
+    },
+    "manuscripts/October-25/PSA_Frontiers_supplement.pdf": {
+      "pages": 13,
+      "sha256": "7300e9efb4d11745a848c47fce8f75f4c0184e13a7066e75650dba675a7a6d22"
+    },
+    "manuscripts/current/PSA_Frontiers_revised.pdf": {
+      "pages": 39,
+      "sha256": "db7c3a71f03ccb6a5409301da5c4446628e987288e2942082156244624aee9b5"
+    },
+    "manuscripts/current/PSA_Frontiers_supplement.pdf": {
+      "pages": 18,
+      "sha256": "ec5a4b631f765c51749eb5388ca68c0bc9612c624990916f36b894221acd467a"
+    }
+  }
 }

@@ -7,7 +7,7 @@ authors:
     given-names: Satyaki
   - family-names: Orzechowski
     given-names: Pawel
-version: "frontiers-revision-v1.0"
-repository-code: "https://github.com/Gubgubi/PSA-Field-Lift"
-url: "https://github.com/Gubgubi/PSA-Field-Lift/releases/tag/frontiers-revision-v1.0"
+version: "paper"
+repository-code: "https://github.com/Gubgubi/Clearance-Affine-Anticipation-for-Dynamic-Navigation-Forecast-Guarantees-and-Planning-Tradeoffs"
+url: "https://github.com/Gubgubi/Clearance-Affine-Anticipation-for-Dynamic-Navigation-Forecast-Guarantees-and-Planning-Tradeoffs/releases/tag/paper"
 abstract: "Research software and reproducibility data for the author manuscript under review at Frontiers in Robotics and AI (manuscript 2040897). See LICENSE.md for file-specific terms."
